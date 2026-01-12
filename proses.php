@@ -5,7 +5,9 @@
 <?php
 include "database.php";
 
+//ini harusnya dokter_id lihat di index.php tidak konsisten 
 $dokter  = $_POST['dokter'] ?? null;   // dari <select name="dokter">
+//ini harusnya tanggal lihat di index.php tidak konsisten 
 $tgl = $_POST['tgl'] ?? null;      // dari <input name="tgl">
 $sumber  = $_POST['sumber'] ?? null;
 $admin_id = $_POST['admin_id'] ?? null;
